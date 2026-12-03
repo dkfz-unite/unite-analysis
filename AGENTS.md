@@ -90,7 +90,7 @@ as CEDP, as the reference rather than older ones.
 
 ### Shared libraries
 
-`Unite.Data.Context` 12.10.14 (latest 12.10.33), `Unite.Indices.Search` 13.10.19,
+`Unite.Data.Context` 12.11.0, `Unite.Indices.Search` 13.10.19,
 `Unite.Cache` 1.0.3 (latest 1.3.0), Docker.DotNet for the orchestrator.
 
 ### CI
