@@ -120,10 +120,13 @@ Options defining which steps of the analysis should be performed.
 
 
 ## Input
-The service downloads the resources of each sample to a sample subdirectory of the working directory and writes:
+The service writes all inputs to the `input` subdirectory of the working directory:
+- `samples/{sample}/` - downloaded resources of each sample (`barcodes.tsv.gz`, `features.tsv.gz`, `matrix.mtx.gz`).
 - `metadata.tsv` - [sample metadata](./api-model-sample-metadata.md).
 - `annotations.tsv` - custom cell annotations (only if provided).
 - `options.json` - analysis options.
+
+The runner writes the results to the `output` subdirectory.
 
 
 ## Results Metadata
@@ -131,8 +134,9 @@ The service downloads the resources of each sample to a sample subdirectory of t
 
 
 ## Results Data
-`GET api/analysis/{id}/data` returns `output.zip` with:
-- `result.data.h5ad` - dataset in [AnnData](https://anndata.readthedocs.io/en/latest/) format. It can be used for further analysis and visualisation, e.g. with [CELLxGENE](https://cellxgene.cziscience.com).
-- `result.meta.json` - result metadata.
+`GET api/analysis/{id}/data` returns `analysis.zip` with:
+- `input/metadata.tsv`, `input/annotations.tsv` (if provided) and `input/options.json` - analysis inputs, without the sample resources.
+- `output/result.data.h5ad` - dataset in [AnnData](https://anndata.readthedocs.io/en/latest/) format. It can be used for further analysis and visualisation, e.g. with [CELLxGENE](https://cellxgene.cziscience.com).
+- `output/result.meta.json` - result metadata.
 
-After processing, the downloaded sample resources are deleted.
+After successful processing, the downloaded sample resources are deleted. If processing fails or the runner is busy, they are kept.
