@@ -100,5 +100,5 @@ to `main`.
 
 ### Known issues
 
-Defects are tracked in the private Jira; see the shared
+Defects are tracked in the private `dkfz-unite/unite-tracking`; see the shared
 [Track defects](../unite-meta/AGENTS.md#track-defects).
