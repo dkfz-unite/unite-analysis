@@ -45,7 +45,7 @@ public class CxgViewerService
             .SetName(name)
             .SetLabel("com.docker.compose.project", "unite")
             .SetVariable("URL_PREFIX", $"/viewer/cxg{number:00}")
-            .SetVariable("FILE_PATH", $"{key}/result.data.h5ad")
+            .SetVariable("FILE_PATH", $"{key}/output/result.data.h5ad")
             .BindPort("80", $"{port}")
             .BindVolume("/app/data/", path)
             .SetNetwork(network, "unite", name, alias);
