@@ -42,8 +42,11 @@ There are no test projects.
 
 ### Build and run
 
+All projects target .NET 11 (`net11.0`) and the Dockerfile uses the
+`aspnet:11.0`/`sdk:11.0` images, so local builds need the .NET 11 SDK.
+
 ```sh
-dotnet build Unite.Analysis.sln
+dotnet build Unite.Analysis.slnx
 dotnet run --project Unite.Analysis.Web --launch-profile http
 ```
 
@@ -90,8 +93,10 @@ as CEDP, as the reference rather than older ones.
 
 ### Shared libraries
 
-`Unite.Data.Context` 12.11.0, `Unite.Indices.Search` 13.10.19,
-`Unite.Cache` 1.0.3 (latest 1.3.0), Docker.DotNet for the orchestrator.
+`Unite.Data.Context` 13.0.0, `Unite.Indices.Search` 14.0.0 and `Unite.Cache`
+2.0.0 (the .NET 11 versions), `Unite.Essentials.Tsv` 4.2.0, and Docker.DotNet
+3.125.15 for the orchestrator. That is the last release of Docker.DotNet, which
+is no longer maintained; the maintained fork is `Docker.DotNet.Enhanced`.
 
 ### CI
 
@@ -100,5 +105,5 @@ to `main`.
 
 ### Known issues
 
-Defects are tracked in the private Jira; see the shared
+Defects are tracked in the private `dkfz-unite/unite-tracking`; see the shared
 [Track defects](../unite-meta/AGENTS.md#track-defects).
