@@ -93,10 +93,10 @@ as CEDP, as the reference rather than older ones.
 
 ### Shared libraries
 
-`Unite.Data.Context` 13.0.0, `Unite.Indices.Search` 14.0.0 and `Unite.Cache`
-2.0.0 (the .NET 11 versions), `Unite.Essentials.Tsv` 4.2.0, and Docker.DotNet
-3.125.15 for the orchestrator. That is the last release of Docker.DotNet, which
-is no longer maintained; the maintained fork is `Docker.DotNet.Enhanced`.
+`Unite.Data.Context`, `Unite.Indices.Search`, `Unite.Cache`,
+`Unite.Essentials.Tsv`, and Docker.DotNet for the orchestrator; the project
+files hold the pinned versions. Docker.DotNet is on its last release and no
+longer maintained; the maintained fork is `Docker.DotNet.Enhanced`.
 
 ### CI
 
