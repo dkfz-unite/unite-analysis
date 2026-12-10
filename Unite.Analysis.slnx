@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Unite.Analysis.Web/Unite.Analysis.Web.csproj" />
+  <Project Path="Unite.Analysis/Unite.Analysis.csproj" />
+  <Project Path="Unite.Orchestrator/Unite.Orchestrator.csproj" />
+</Solution>
